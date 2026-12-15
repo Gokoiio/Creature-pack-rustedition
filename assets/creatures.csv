@@ -1,0 +1,101 @@
+id|name|element|temperament|appearance
+001|Mosswink|Verdant|curious|a fern-fringed face with dew-bright eyes
+002|Cindercub|Ember|brave|a soot-soft cub with a candle-tail
+003|Brinibble|Tide|playful|a bubble-helmeted swimmer with ribbon fins
+004|Pebblit|Stone|patient|a round pebble shell flecked with mica
+005|Zephyroo|Gale|bouncy|a cloud-pouched hopper with feather ears
+006|Glimmermoth|Lumen|dreamy|velvet wings dusted in pale starlight
+007|Duskettle|Gloom|shy|a dusk-colored kettle shell with glowing seams
+008|Thornoodle|Verdant|mischievous|a springy vine body crowned by tiny buds
+009|Kindlekit|Ember|loyal|a foxlike flame tuft curled around its paws
+010|Puddlepip|Tide|gentle|a clear raindrop body with a tiny lily cap
+011|Craggle|Stone|stubborn|a craggy little head with polished pebble cheeks
+012|Whistlebun|Gale|cheerful|a soft breeze-shaped bun with a spiral tail
+013|Daylark|Lumen|hopeful|sunny plume feathers with a bright brow gem
+014|Nightsprig|Gloom|thoughtful|a shadowy sprout wearing a crescent leaf
+015|Fablefern|Verdant|wise|a walking fern scroll with golden spores
+016|Toastwyrm|Ember|sleepy|a curled ember dragon with toasted scale tips
+017|Coraloo|Tide|sociable|a coral crown and translucent finned feet
+018|Graniteer|Stone|protective|a sturdy moss-backed guardian with crystal horns
+019|Gustling|Gale|restless|a floating puff with whirring petal ears
+020|Prismouse|Lumen|clever|a tiny glassy mouse with a rainbow whisker
+021|Velvurne|Gloom|reserved|a velvet dusk cloak hiding one violet eye
+022|Bramblet|Verdant|bold|a bramble ball with soft leaf mittens
+023|Flickerfin|Ember|curious|a bright finned sprite leaving warm sparks
+024|Mallowisp|Tide|kind|a marshmallow-soft wisp drifting above ripples
+025|Slatekip|Stone|energetic|a slate shell on spring-loaded stone feet
+026|Puffinny|Gale|friendly|a plush cloud bird with wind-swept cheeks
+027|Lumenelope|Lumen|graceful|a lantern-eyed fawn with luminous spots
+028|Murkmallow|Gloom|patient|a dark marshmallow puff with silver freckles
+029|Acornox|Verdant|protective|an acorn-helmeted beetle with twig antlers
+030|Saffragon|Ember|proud|a saffron-scaled dragonet with a warm crest
+031|Tideroo|Tide|bouncy|a wave-footed joey with a shell-shaped pouch
+032|Basaltusk|Stone|brave|a basalt boarlet with glowing quartz tusks
+033|Skydoodle|Gale|creative|a drifting doodle-cloud with ink-blue curls
+034|Opaline|Lumen|calm|a pearl-bodied gecko with opal toe pads
+035|Shadeberry|Gloom|playful|a berry-shaped shadow with a leaflike cape
+036|Cloverclaw|Verdant|loyal|a soft pawed creature with four lucky leaves
+037|Sparkwren|Ember|restless|a tiny wren with a crackling crest plume
+038|Bloopfin|Tide|silly|a round blue swimmer with floppy glass fins
+039|Micafox|Stone|clever|a fox cub whose coat glints like mica
+040|Breezlet|Gale|gentle|a breeze-sailed kitten with ribbon whiskers
+041|Suncapra|Lumen|cheerful|a small goat with a bright sunflower ruff
+042|Hushowl|Gloom|wise|a quiet owl with smoky feathers and moon eyes
+043|Willowisp|Verdant|dreamy|a floating willow seed with a leafy lantern
+044|Pepperflare|Ember|mischievous|a pepper-shaped sprite with a flickering crown
+045|Nacreel|Tide|elegant|a nacre shell with a long, flowing tail
+046|Tumbletuff|Stone|bouncy|a woolly pebble beast with a rolling gait
+047|Skipperoo|Gale|adventurous|a cloud-sailed marsupial with bright blue feet
+048|Auroray|Lumen|hopeful|a gentle ray with an aurora-striped fin
+049|Inkimp|Gloom|mischievous|an ink-drop imp with a quill-shaped tail
+050|Budgeroo|Verdant|sociable|a branch-perched bud creature with a flower bib
+051|Charfinch|Ember|brave|a charcoal finch with ember-tipped wings
+052|Ripplekin|Tide|kind|a water-silk spirit with tiny ripple rings
+053|Fossiluff|Stone|sleepy|a plush fossil shell with sleepy amber eyes
+054|Galegoose|Gale|proud|a downy goose with swirling wind plumes
+055|Stardillo|Lumen|shy|a star-speckled armadillo with a glowing shell
+056|Murkling|Gloom|curious|a little fog creature with one bright button eye
+057|Mossmunk|Verdant|energetic|a mossy squirrel with seed-pouch cheeks
+058|Candlehorn|Ember|protective|a gentle horned fawn with a candle-bright crown
+059|Drizzletoad|Tide|patient|a tiny raincoat toad with glassy spots
+060|Crystibble|Stone|clever|a crystal-backed mole with twinkling claws
+061|Whirlit|Gale|restless|a spinning petal with a smiling face
+062|Daydreamer|Lumen|dreamy|a floating lamb with a soft halo of light
+063|Gloamcat|Gloom|reserved|a velvet cat with a dusk-gradient tail
+064|Fernling|Verdant|hopeful|a sprout creature wearing curled fern slippers
+065|Coppersnap|Ember|silly|a coppery snapper with a little fire moustache
+066|Pearlkip|Tide|graceful|a pearl-shelled hatchling with wave-shaped ears
+067|Boulderbeak|Stone|proud|a stout bird with a smooth boulder beak
+068|Cloudlet|Gale|gentle|a floating cloud pup with cottony paws
+069|Gleamfinch|Lumen|sociable|a gold-flecked bird with a tiny lantern chest
+070|Duskmelon|Gloom|playful|a round twilight fruit with a shadowy rind
+071|Pollenpup|Verdant|friendly|a fuzzy pup with a pollen-yellow flower collar
+072|Torchling|Ember|curious|a tiny torch spirit with a bobbing flame crest
+073|Seaglass|Tide|calm|a smooth sea-glass body with a turquoise belly
+074|Flintelope|Stone|brave|a nimble fawn with flint-chip markings
+075|Draftling|Gale|creative|a paper-winged sprite carried by a soft draft
+076|Halohare|Lumen|bouncy|a moonlit hare with glowing round paws
+077|Shiveroot|Gloom|thoughtful|a twisted root with a faint blue glow
+078|Vinewhistle|Verdant|mischievous|a hollow vine flute with leafy feet
+079|Emberfin|Ember|loyal|a warm little fish with a flickering dorsal fin
+080|Lagoonoodle|Tide|silly|a ribbon-bodied lagoon swimmer with bubble eyes
+081|Quartzlet|Stone|dreamy|a small quartz beast with a faceted back
+082|Windle|Gale|wise|a long-eared creature wrapped in swirling air
+083|Prismapup|Lumen|hopeful|a bright pup with a prism-shaped nose
+084|Velvetide|Gloom|gentle|a dim tidepool spirit in a velvet shell
+085|Spriggan|Verdant|bold|a tiny twig giant with bright green brows
+086|Flarekit|Ember|energetic|a nimble kitten with a comet flame tail
+087|Brooklet|Tide|patient|a stream-shaped creature with pebble toes
+088|Obsidoodle|Stone|creative|an obsidian orb with chalky doodle patterns
+089|Skylarkle|Gale|cheerful|a sky-blue lark with a spiral cloud crest
+090|Moonmote|Lumen|shy|a floating mote with a small silver halo
+091|Umbrelling|Gloom|protective|a shy shadow beneath a tiny umbrella cap
+092|Leafleap|Verdant|bouncy|a green leaper with broad leaf spring shoes
+093|Crispettle|Ember|proud|a crisp red beetle with glowing amber dots
+094|Tanglefin|Tide|mischievous|a playful finned sprite trailing seaweed curls
+095|Mossquake|Stone|stubborn|a mossy boulder with determined little eyes
+096|Breezebloom|Gale|dreamy|a flower puff drifting on invisible currents
+097|Sunspindle|Lumen|clever|a golden spider spinning beams of soft light
+098|Shadowlark|Gloom|wise|a dusky songbird with a glimmering throat
+099|Heartwood|Verdant|kind|an ancient heart-shaped seed with root feet
+100|Everglow|Lumen|hopeful|a radiant moon creature with a shimmering crown
