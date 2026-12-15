@@ -1,0 +1,48 @@
+[package]
+name = "creature-pack"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+
+[lib]
+name = "creature_pack"
+path = "src/lib.rs"
+crate-type = ["rlib", "cdylib"]
+
+[package.metadata.android]
+package = "com.creaturepack.game"
+assets = "assets"
+apk_name = "creature-pack"
+
+[package.metadata.android.sdk]
+min_sdk_version = 23
+target_sdk_version = 35
+
+[package.metadata.android.application]
+label = "Creature Pack"
+theme = "@android:style/Theme.Material.Light.NoActionBar"
+uses_cleartext_traffic = false
+
+[package.metadata.android.application.activity]
+orientation = "portrait"
+
+[[bin]]
+name = "creature-pack"
+path = "src/main.rs"
+
+[dependencies]
+rand = { version = "0.8", features = ["std_rng"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+macroquad = "0.4"
+
+[target.'cfg(target_os = "android")'.dependencies]
+macroquad = { version = "0.4", features = ["audio"] }
+
+[profile.release]
+lto = true
+opt-level = "s"
+codegen-units = 1
+strip = true
